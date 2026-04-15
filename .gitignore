@@ -1,0 +1,24 @@
+# Datasets
+*.csv
+
+# Model checkpoints
+*.pt
+*.bin
+*.safetensors
+saved_model/
+baseline_model/
+mitigated_model/
+poisoned_model/
+reweighed_model/
+oversampled_model/
+results/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
